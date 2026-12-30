@@ -1,0 +1,64 @@
+
+
+/* Navbar */
+
+.navbar {
+  height: 75px;
+  width: 100%;
+  background-color: #f46d8d;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+  border-bottom: 1px solid #f6f6f8;
+}
+
+/* Logo */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo h2 {
+  font-size: 25px;
+  color: #eee9f3;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  background-color: #ece9f3;
+  color: #430717;
+  padding: 9px 13px;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+/* Right section */
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.welcome-text {
+  color: #c7c5d9;
+  font-size: 14px;
+}
+
+.profile {
+  height: 40px;
+  width: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #fbcfe8;
+  border-radius: 50%;
+  font-size: 22px;
+}
